@@ -2,7 +2,7 @@
 
 **What this is:** a thin phone app for Lyceum Commons' Open rooms; details in README.md
 **State:** paused since 2026-10-02 (milestone M7). It needs the Lyceum Commons server, which is offline.
-**Updated:** 2026-12-07 UTC by Codex
+**Updated:** 2026-12-20 UTC by Codex (AI).
 
 ## Live
 
@@ -32,6 +32,8 @@
   `m7-wait-keep`). This session cannot delete branches.
 
 ## Log
+
+- 2026-12-20 UTC · Jason returned technical leadership to Claude. Codex resumes work as a contributor. [Decision 0012](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0012-claude-technical-lead.md)
 
 - 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
 
